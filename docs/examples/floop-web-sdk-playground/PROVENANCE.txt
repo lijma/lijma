@@ -1,0 +1,20 @@
+# Floop SDK 0.2.0 — local demo playground
+
+Marketing experience asset; not a production app or a hosted Floop client. Serve this directory over a static HTTP server. Do not mount inside an authenticated dashboard or add analytics. The expected publishing location is a standalone public path such as `/demo/web-sdk/`, if the owner chooses to publish. The page has an explicit local-memory notice, accepts only preset fictional feedback, uses no storage and no network API, and uses `connect-src 'none'`. Only deliberate external navigation opens the official product or docs, with no referrer.
+
+## SDK provenance
+
+- Downloaded from the public GitHub release: https://github.com/lijma/floop-sdk/releases/download/v0.2.0/floop-feedback-0.2.0.tgz
+- Package `@floop/feedback`, version 0.2.0, MIT.
+- SHA-256 of archive: `424996ff4977f627e886ca9ee2241b276cca6ecc0449777e7d41b6a8dd8ad6fd`.
+- `vendor/floop-feedback-0.2.0.js` is the package's verbatim `src/index.js`, with original `vendor/LICENSE`.
+- Uses actual exports `selectElement`, `selectRegion`, `installErrorCollection`. Intentionally does not instantiate SDK `createFeedbackClient`, which is a network client.
+- For the error collector, a fresh isolated EventTarget plus one synthetic caught exception, explicit consent, and no canvas. No real window error listeners. The `booking-demo.js:42:8` synthetic frame is intentionally fake. Selection's original page path is replaced by fictional ID. Example reports are an illustrative local adapter format, not a server response or real diagnostic trace.
+
+## Local entry point
+
+`python3 -m http.server 8765 --bind 127.0.0.1` from this directory, then open http://127.0.0.1:8765/ in a browser. Use an HTTP origin, since opening ES modules as file:// is blocked by many browsers. No external assets or third-party fonts. No remote report submission is supported.
+
+## Privacy and limitations
+
+No real user information; no text input; no actual bookings; no payment; no screenshots; no collection of true page errors; no external API calls; local JSON only. Reset clears records; reload clears everything. Pointer-based region selection requires a user drag inside the demonstration card. All control buttons and dropdowns are keyboard-operable, but graphical selection is pointer-based; keyboard-only selection of elements and regions is not supported by this SDK version. Outgoing CTA opens the official product/docs in a new tab; this deliberate navigation is not a report submission.

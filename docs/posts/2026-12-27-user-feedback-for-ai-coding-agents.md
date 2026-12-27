@@ -140,6 +140,8 @@ Try the [Floop interactive demo](https://floop-server.vercel.app/?utm_source=mar
 
 No build ready? [Open a fictional booking page](https://lijma.github.io/lijma/examples/floop-first-review/v1/) and use its URL to create a live website review in Floop. Follow the [first-review challenge](https://github.com/lijma/floop-server-doc/blob/main/examples/first-review/README.md) to practice reporting and verifying a finding. The example accepts no real bookings or personal information.
 
+Want to see exactly what a Web SDK report contains without an account? [Try the local-only Floop SDK playground](https://lijma.github.io/lijma/examples/floop-web-sdk-playground/). Select an element or region and inspect an example record; the real SDK collects selection context, but no report is sent to a server.
+
 If you try it, we'd love to know where the process breaks down: publishing a review, leaving actionable feedback, retrieving evidence, or validating the fix. Report feature requests and bugs in the [public issue tracker](https://github.com/lijma/floop-server-doc/issues) without credentials, private screenshots or real user data.
 
 - [Floop CLI 2.2.0 on PyPI](https://pypi.org/project/floop/2.2.0/)

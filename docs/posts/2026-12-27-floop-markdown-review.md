@@ -78,3 +78,5 @@ tags:
 
 
 没有现成项目？[打开一个虚构的预约页](https://lijma.github.io/lijma/examples/floop-first-review/v1/)，将它的 HTTPS 地址用于 Floop 网站评审，按[三分钟网页评审练习](https://github.com/lijma/floop-server-doc/blob/main/examples/first-review/README.zh-CN.md)试着指出一处不清晰的交互。示例不涉及真实预约、支付或个人信息。
+
+如果想先了解 Web SDK 能提供哪些界面上下文，可打开[无需登录的本地试玩页](https://lijma.github.io/lijma/examples/floop-web-sdk-playground/)，在虚构页面选中元素或框选区域，查看示例 JSON。使用真实 SDK 的选择能力，但示例记录只保留在浏览器内存，不上报服务器。
