@@ -29,7 +29,7 @@ theme:
 nav:
   - Home: index.md
   - fgeo: https://github.com/lijma/fgeo
-  - floop: https://github.com/lijma/floop-server
+  - floop: https://floop-server.vercel.app/
   - fdesign: https://github.com/lijma/fdesign
   - fcontext: https://github.com/lijma/fcontext
   - testboat: https://lijma.github.io/testboat/

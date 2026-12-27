@@ -75,3 +75,6 @@ tags:
 在结算页原型上，问“跨日付款时，这里还显示减免金额吗？”在汇报用的演示稿上，问“这一页的优惠使用量，按下单还是按付款统计？”同一句业务规则，落在三个地方，要检查的东西完全不同。
 
 [用 Floop 免费试一次评审](https://floop-server.vercel.app/)。只带一段有歧义的文档，邀请一个能做决定的人。第二版出来后，看看他能不能从验收用例里认出自己提的那个问题。
+
+
+没有现成项目？[打开一个虚构的预约页](https://lijma.github.io/lijma/examples/floop-first-review/v1/)，将它的 HTTPS 地址用于 Floop 网站评审，按[三分钟网页评审练习](https://github.com/lijma/floop-server-doc/blob/main/examples/first-review/README.zh-CN.md)试着指出一处不清晰的交互。示例不涉及真实预约、支付或个人信息。
