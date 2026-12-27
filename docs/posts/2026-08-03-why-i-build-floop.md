@@ -134,6 +134,6 @@ Fdesign 可以负责把设计规则和原型做进工程；fppt 可以负责生�
 
 知道该改什么，才是反馈系统的价值。
 
-项目地址：
+更新于 2026 年 12 月 27 日。现在也可以把 Markdown 文档发给同事评审。
 
-[github.com/lijma/floop-client](https://github.com/lijma/floop-client)
+[用 Floop 分享第一份评审链接](https://floop-server.vercel.app/)
