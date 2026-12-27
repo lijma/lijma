@@ -1,9 +1,25 @@
 ---
 title: 关于码文说
-description: 关注企业AI落地和复杂系统实践，把想法变成成果，把能力变成增长。
+description: Marvin Ma，VP Engineering，关注工程领导力、企业 AI、产品交付、复杂系统实践，以及保险科技与数字健康。
 ---
 
-# 关于码文说
+# 关于码文说 / About Me
+
+## 关于我 / About Marvin
+
+I’m a VP of Engineering working at the intersection of technology, product and business, with domain experience in InsurTech and digital health.
+
+My background spans software engineering, consulting, pre-sales and delivery. What interests me most is turning complex business problems into practical technology systems and measurable outcomes.
+
+I’m currently exploring how AI changes the way teams understand requirements, build products, make decisions and validate results. I also build and share independent products and open-source tools, using real experiments to turn ideas into reusable methods.
+
+I write about engineering leadership, enterprise AI, product delivery and what I learn along the way.
+
+Sharing my journey from ideas to impact.
+
+---
+
+## 关于码文说
 
 码文说 (MarvinTalk) 关注企业AI落地和复杂系统实践，把想法变成成果，把能力变成增长。
 

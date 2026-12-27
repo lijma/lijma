@@ -1,6 +1,14 @@
 ### Hi, I'm Marvin (码文)
 
-I focus on enterprise AI implementation and complex-system practice, sharing how ideas become real products, business outcomes, and things more people can see.
+I’m a VP of Engineering working at the intersection of technology, product and business, with domain experience in InsurTech and digital health.
+
+My background spans software engineering, consulting, pre-sales and delivery. What interests me most is turning complex business problems into practical technology systems and measurable outcomes.
+
+I’m currently exploring how AI changes the way teams understand requirements, build products, make decisions and validate results. I also build and share independent products and open-source tools, using real experiments to turn ideas into reusable methods.
+
+I write about engineering leadership, enterprise AI, product delivery and what I learn along the way.
+
+Sharing my journey from ideas to impact.
 
 **For**: business owners, business leaders, and individual creators who want to use technology and AI to turn ideas into real business outcomes or digital products.
 
