@@ -1,0 +1,33 @@
+网站 / AI 原型评审邀请模板（码文说 MarvinTalk）
+
+项目名：
+本轮评审目标：
+本轮构建版本 / 静态版本标识：
+评审入口（仅在授权范围内分享）：
+测试条件（设备、浏览器、虚构测试数据；密码通过安全渠道提供）：
+
+请检查的 3 个任务：
+1. 操作：                    期望结果：
+2. 操作：                    期望结果：
+3. 操作：                    期望结果：
+
+本轮不评审：
+问题记录：页面/位置、操作、实际结果、期望结果、原版本。
+新需求：单独注明，评估范围及影响。
+意见汇总人（角色）：
+最终业务确认人（角色）：
+反馈截止（日期、时间、时区）：
+本轮结束方式：须修复 / 允许下一阶段 / 待正式验收
+未收到反馈不自动视为验收通过，除非双方明确约定。
+
+原反馈修复后，保留原记录并记录复验版本、评审人、预期/实际结果。
+用自己的项目进行评审；不上传客户隐私、凭证或未经授权的内部页面。
+
+更多方法：
+https://lijma.github.io/lijma/2026/12/31/website-client-review-invitation/
+复验记录：https://lijma.github.io/lijma/2026/12/29/client-acceptance-retest-record/
+免登录本地演练（不提交真实反馈）：https://lijma.github.io/lijma/examples/floop-web-sdk-playground/
+项目试用指南：https://lijma.github.io/lijma/examples/floop-delivery-pilot/
+Floop：https://floop-server.vercel.app/
+
+AI 生成文本；模板不代替双方正式约定的验收流程。

@@ -1,0 +1,34 @@
+Client website / AI prototype review brief — MarvinTalk
+
+Project:
+Goal of this review round:
+Build or static version identifier:
+Review link (share only with authorized reviewers):
+Test conditions (device, browser, fictional test data; share credentials through a secure channel):
+
+Three review tasks
+1. Action:                       Expected result:
+2. Action:                       Expected result:
+3. Action:                       Expected result:
+
+Out of scope for this round:
+Report issues with page/location, steps, actual result, expected result and original version.
+Separate change requests from defects in the agreed scope.
+Feedback coordinator (role):
+Final business decision maker (role):
+Feedback deadline (date, time, time zone):
+End-of-round decision: changes needed / proceed to next stage / pending formal acceptance.
+Silence does not imply approval unless both parties explicitly agreed otherwise.
+
+After a fix, keep the original issue and record the revised build, reviewer, expected and actual result.
+Use authorized, non-sensitive projects. Never upload private customer data or credentials.
+
+Chinese walkthrough:
+https://lijma.github.io/lijma/2026/12/31/website-client-review-invitation/
+Bilingual pilot guide:
+https://lijma.github.io/lijma/examples/floop-delivery-pilot/
+No-login local practice (does not submit actual feedback):
+https://lijma.github.io/lijma/examples/floop-web-sdk-playground/
+Create a Floop review: https://floop-server.vercel.app/
+
+AI-generated text. This template does not replace your agreed formal acceptance process.
