@@ -76,6 +76,8 @@ tags:
 
 [中文纯文本模板（可保存）](https://lijma.github.io/lijma/examples/floop-review-kit/client-review-brief-zh.txt) · [English template](https://lijma.github.io/lijma/examples/floop-review-kit/client-review-brief-en.txt)
 
+**在线生成邀请：** [免费客户评审邀请生成器](https://floop-review-brief.malijie727.workers.dev/)。填写版本、评审任务和期望结果，即可复制或下载中英文邀请；无需账号，填写内容仅在浏览器内处理。
+
 ## 4. 先把第一次评审跑通
 
 有了邀请，下一步是把反馈直接留在实际评审对象上，减少项目负责人重新转述的工作。
