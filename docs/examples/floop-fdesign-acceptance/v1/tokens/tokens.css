@@ -1,0 +1,75 @@
+/* fdesign Design Tokens — W3C DTCG */
+/* DO NOT EDIT — regenerate with: fdesign token view */
+:root {
+  /* ── Global Tokens ── */
+  --color-blue-500: #2563EB;
+  --color-purple-500: #7C3AED;
+  --color-amber-500: #F59E0B;
+  --color-white: #FFFFFF;
+  --color-gray-50: #F8FAFC;
+  --color-gray-100: #F1F5F9;
+  --color-gray-200: #E2E8F0;
+  --color-gray-500: #64748B;
+  --color-gray-900: #0F172A;
+  --color-red-500: #EF4444;
+  --color-green-500: #22C55E;
+  --dimension-space-1: 4px;
+  --dimension-space-2: 8px;
+  --dimension-space-3: 12px;
+  --dimension-space-4: 16px;
+  --dimension-space-6: 24px;
+  --dimension-space-8: 32px;
+  --dimension-space-12: 48px;
+  --dimension-space-16: 64px;
+  --dimension-radius-sm: 4px;
+  --dimension-radius-md: 8px;
+  --dimension-radius-lg: 12px;
+  --dimension-radius-full: 9999px;
+  --fontFamily-sans: Inter, system-ui, sans-serif;
+  --fontFamily-mono: JetBrains Mono, monospace;
+  --fontWeight-regular: 400;
+  --fontWeight-medium: 500;
+  --fontWeight-semibold: 600;
+  --fontWeight-bold: 700;
+
+  /* ── Semantic Tokens ── */
+  --color-primary: #2563EB;
+  --color-secondary: #7C3AED;
+  --color-accent: #F59E0B;
+  --color-background: #FFFFFF;
+  --color-surface: #F8FAFC;
+  --color-text: #0F172A;
+  --color-text-muted: #64748B;
+  --color-border: #E2E8F0;
+  --color-error: #EF4444;
+  --color-success: #22C55E;
+  --spacing-base: 16px;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --font-body: Inter, system-ui, sans-serif;
+  --font-code: JetBrains Mono, monospace;
+  --radius-default: 8px;
+  --radius-small: 4px;
+  --radius-large: 12px;
+  --radius-full: 9999px;
+
+  /* ── Component Tokens ── */
+  --button-background: #2563EB;
+  --button-text: #FFFFFF;
+  --button-radius: 8px;
+  --button-padding-x: 16px;
+  --button-padding-y: 8px;
+  --card-background: #F8FAFC;
+  --card-border: #E2E8F0;
+  --card-radius: 12px;
+  --card-padding: 24px;
+  --input-background: #FFFFFF;
+  --input-border: #E2E8F0;
+  --input-text: #0F172A;
+  --input-radius: 8px;
+  --input-padding-x: 8px;
+  --input-padding-y: 4px;
+}
