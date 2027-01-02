@@ -86,7 +86,7 @@ tags:
 - 出现问题时，与评审者一起确认预期，再把记录交回实施人员。
 - 新版本上线后，按原问题做复验。[这里有一份复验记录模板](https://lijma.github.io/lijma/2026/12/29/client-acceptance-retest-record/)，可以和本篇搭配使用。
 
-如果你不熟悉网页内标注，先打开[无需登录的本地练习页](https://lijma.github.io/lijma/examples/floop-web-sdk-playground/)。练习只在本地浏览器模拟，不会提交真实反馈。想在自己的项目上收集意见时，可以参考[双语项目试用指南](https://lijma.github.io/lijma/examples/floop-delivery-pilot/)或访问 [Floop](https://floop-server.vercel.app/)。正式创建项目需要账号，访客是否能评论取决于项目权限。外部 live URL 使用点/区域标注，部分站点限制嵌入；[移动触碰问题](https://github.com/lijma/floop-server-doc/issues/1)仍在跟踪。不要上传客户隐私、凭证或未经授权的内部页面。
+如果你不熟悉网页内标注，先打开[无需登录的本地练习页](https://lijma.github.io/lijma/examples/floop-web-sdk-playground/)。练习只在本地浏览器模拟，不会提交真实反馈。想在自己的项目上收集意见时，可以参考[双语项目试用指南](https://lijma.github.io/lijma/examples/floop-delivery-pilot/)或访问 [Floop](https://floop-server.vercel.app/)。正式创建项目需要账号，访客是否能评论取决于项目权限。外部 live URL 使用点/区域标注，部分站点限制嵌入；[移动触碰问题](https://github.com/lijma/floop-server-doc/issues/1)已于 1 月 1 日在生产环境修复，项目记录确认 320px 和 390px Chrome 触摸模拟复验通过，尚无原报告者独立复验记录。不要上传客户隐私、凭证或未经授权的内部页面。
 
 ## 5. 怎么判断模板是否真的有用？
 
